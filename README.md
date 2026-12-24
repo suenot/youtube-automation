@@ -23,7 +23,7 @@ uv run --locked python -m camoufox fetch
 uv run --locked youtube-automation --version
 ```
 
-Dependencies are pinned in `pyproject.toml` and `uv.lock`: Camoufox 0.5.7 with its paired browser `official/156.0.1-beta.34`, Playwright 1.60.0 and [inbox-automation](https://github.com/suenot/inbox-automation) 0.3.2. An optional `CAMOUFOX_EXECUTABLE_PATH` must identify that paired browser with matching `version.json`.
+Dependencies are pinned in `pyproject.toml` and `uv.lock`: Camoufox 0.5.7 with its paired browser `official/156.0.1-beta.34`, Playwright 1.60.0 and [inbox-automation](https://github.com/suenot/inbox-automation) 0.3.4. An optional `CAMOUFOX_EXECUTABLE_PATH` must identify that paired browser with matching `version.json`.
 
 ## Comments
 
@@ -57,7 +57,7 @@ uv run youtube-automation logout --account main
 | 0 | Done |
 | 2 | Wrong input, or a sign-in is needed |
 | 3 | Failed before anything was sent |
-| 4 | The click on Reply happened, but YouTube did not confirm it. Look at the comment; the same request is never sent again |
+| 4 | The click on Reply happened, but YouTube did not confirm it or the result could not be saved. Look at the comment; the same request is never sent again |
 
 `messages --before MESSAGE_ID` reads the messages before that one.
 
