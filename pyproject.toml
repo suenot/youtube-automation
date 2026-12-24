@@ -1,0 +1,37 @@
+[build-system]
+requires = ["hatchling==1.27.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "youtube-automation"
+version = "0.3.0"
+description = "Read the comments under your own YouTube videos and reply to them through YouTube Studio in your own browser session"
+readme = "README.md"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+  "camoufox==0.5.7",
+  "inbox-automation @ git+https://github.com/suenot/inbox-automation@v0.3.2",
+  "playwright==1.60.0",
+]
+
+[project.urls]
+Repository = "https://github.com/suenot/youtube-automation"
+
+[project.scripts]
+youtube-automation = "youtube_automation.inbox:main"
+
+[dependency-groups]
+dev = ["pytest==8.4.2", "pytest-asyncio==1.2.0"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/youtube_automation"]
+
+[tool.hatch.build.targets.sdist]
+include = ["/src", "/tests", "/CHANGELOG.md", "/VERSION"]
+
+[tool.hatch.metadata]
+allow-direct-references = true
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]

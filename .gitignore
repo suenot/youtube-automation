@@ -1,1 +1,7 @@
 .DS_Store
+.local/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+dist/
