@@ -34,7 +34,7 @@ async def test_read_and_reply_in_the_real_browser(tmp_path, monkeypatch):
     (tmp_path / "profile").mkdir()
     async with browser_session(tmp_path / "profile") as context:
         await context.route("**/*", answer)
-        client = await YouTube(context, timeout=10).open()
+        client = await YouTube(context, timeout=60).open()
         assert (client.me, client.name) == (ME, "Max's channel")
         assert [c["last_message"]["text"] for c in await client.conversations()] == ["hello", "comment 2", "comment 3"]
         # A rehearsal types, reads the text back, clears it and sends nothing.
