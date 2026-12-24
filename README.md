@@ -13,7 +13,7 @@ It drives YouTube Studio itself in [Camoufox](https://github.com/daijro/camoufox
 
 ## Install
 
-Needs Python 3.12 or 3.13 and [uv](https://docs.astral.sh/uv/getting-started/installation/). macOS or Linux.
+Needs Python 3.12 or 3.13 and [uv](https://docs.astral.sh/uv/getting-started/installation/). macOS or Linux; on Linux also install the system package `xvfb`, because a browser without a window runs on a virtual display there.
 
 ```sh
 git clone https://github.com/suenot/youtube-automation
@@ -23,7 +23,7 @@ uv run --locked python -m camoufox fetch
 uv run --locked youtube-automation --version
 ```
 
-Dependencies are pinned in `pyproject.toml` and `uv.lock`: Camoufox 0.5.7 with its paired browser `official/156.0.1-beta.34`, Playwright 1.60.0 and [inbox-automation](https://github.com/suenot/inbox-automation) 0.3.1. An optional `CAMOUFOX_EXECUTABLE_PATH` must identify that paired browser with matching `version.json`.
+Dependencies are pinned in `pyproject.toml` and `uv.lock`: Camoufox 0.5.7 with its paired browser `official/156.0.1-beta.34`, Playwright 1.60.0 and [inbox-automation](https://github.com/suenot/inbox-automation) 0.3.2. An optional `CAMOUFOX_EXECUTABLE_PATH` must identify that paired browser with matching `version.json`.
 
 ## Comments
 

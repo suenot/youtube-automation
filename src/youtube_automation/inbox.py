@@ -165,7 +165,7 @@ class YouTube(Client):
 
         def take(page):
             for thread in parse.threads(page):
-                found.setdefault(parse.top(thread)["commentId"], parse.conversation(thread, self.me, now))
+                found[parse.top(thread)["commentId"]] = parse.conversation(thread, self.me, now)  # the latest answer is the freshest
 
         page = await self._list()
         take(page)

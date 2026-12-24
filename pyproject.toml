@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.12,<3.14"
 dependencies = [
   "camoufox==0.5.7",
-  "inbox-automation @ git+https://github.com/suenot/inbox-automation@v0.3.1",
+  "inbox-automation @ git+https://github.com/suenot/inbox-automation@v0.3.2",
   "playwright==1.60.0",
 ]
 

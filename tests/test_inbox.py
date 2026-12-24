@@ -68,6 +68,21 @@ async def test_an_old_comment_with_a_new_reply_comes_first(page):
     assert found[0]["id"] == comment_id(900) and found[0]["last_message"]["text"] == "late" and len(found) == 3
 
 
+async def test_a_reply_that_arrives_between_the_two_requests_is_shown(page):
+    client = await opened(page)
+    ask, first = client._list, comment_id(0)
+
+    async def later(**only):
+        if only:
+            page.studio.threads[first] = thread(0, NOW - 5 * 60 * SECOND, (NOW - 30 * SECOND, "@bob", "late"))
+            page.studio.follow_up = [first]
+        return await ask(**only)
+
+    client._list = later
+    found = await client.conversations(3)
+    assert found[0]["id"] == first and found[0]["last_message"]["text"] == "late"
+
+
 async def test_replies_page_back_without_gaps_or_repeats(page):
     client = await opened(page)
     seen, before = [], None

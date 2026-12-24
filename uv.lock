@@ -406,8 +406,8 @@ wheels = [
 
 [[package]]
 name = "inbox-automation"
-version = "0.3.1"
-source = { git = "https://github.com/suenot/inbox-automation?rev=v0.3.1#734234e2539415a5bc5afd27a60d54c1371f81a4" }
+version = "0.3.2"
+source = { git = "https://github.com/suenot/inbox-automation?rev=v0.3.2#224ca6eeb6c7a72bdb3e38af3fd4c5431ee866b0" }
 dependencies = [
     { name = "aiohttp" },
     { name = "camoufox" },
@@ -1037,7 +1037,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "camoufox", specifier = "==0.5.7" },
-    { name = "inbox-automation", git = "https://github.com/suenot/inbox-automation?rev=v0.3.1" },
+    { name = "inbox-automation", git = "https://github.com/suenot/inbox-automation?rev=v0.3.2" },
     { name = "playwright", specifier = "==1.60.0" },
 ]
 
