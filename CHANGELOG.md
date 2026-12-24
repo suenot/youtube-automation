@@ -4,10 +4,19 @@ All notable changes to this repository are documented here. The format follows K
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-24
+
 ### Added
 
+- `youtube-automation`: read the comments under your own videos and reply to them,
+  from the command line or through a local HTTP service with new-comment events.
+  A comment with its replies is one conversation. Every reply is public.
 - Document the successful saved-session refresh and public Key West Short,
   including an independent cookie-free playback check.
+
+### Changed
+
+- The submodules are fetched over HTTPS, so the package installs without a GitHub key.
 
 ## [0.2.1] - 2026-10-08
 
