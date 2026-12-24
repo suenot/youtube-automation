@@ -8,11 +8,12 @@ All notable changes to this repository are documented here. The format follows K
 
 ### Fixed
 
+- One thread that cannot be read no longer drops the new-comment events of all those after it. The service opens the page again and repeats the read; if it fails again, only the newest comment of that thread is reported.
 - When a reply left and the journal could not be written after that (a full disk), the command ends with exit code 4 (`SUBMISSION_UNCERTAIN`). Before, it was 3, which means that nothing was sent.
 
 ### Changed
 
-- The shared core is inbox-automation 0.3.3.
+- The shared core is inbox-automation 0.3.4.
 
 ## [0.3.0] - 2026-12-24
 
