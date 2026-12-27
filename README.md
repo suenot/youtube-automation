@@ -102,6 +102,8 @@ The journal keeps a digest of each reply, not its text.
 
 Checked on the live site with a saved session: finding out which channel is signed in, listing comments, reading one, and the reply field up to the click. That channel had one comment and no replies. Replies, long lists and sending were so far checked only in the real browser against an invented page built like Studio's. The sign-in window was not tried with a channel yet.
 
+What was not checked live still needs people with real accounts: [testers wanted](https://github.com/suenot/youtube-automation/issues/5).
+
 - **Times are not exact.** Studio says only "2 months ago". A reply's time is read from its id, where YouTube keeps it undocumented, and is right to within a minute. A comment nobody has answered has only Studio's words, so its time is approximate.
 - Only published comments are listed, not those held for review.
 - A reply by someone else to an old comment can be missed when you never answered in that thread: Studio lists comments by the time of the comment, not of its last reply.
